@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "PickSafe",
+    "X": 0,
+    "Y": 0,
+    "Z": -50,
+    "R": 0,
+    "Speed": 300,
+    "Accel": 3000,
+    "SafeZ": 10,
+    "Tool": "vacuum1",
+    "Enabled": true
+  },
+  {
+    "Name": "Place",
+    "X": 200,
+    "Y": 200,
+    "Z": -50,
+    "R": 0,
+    "Speed": 300,
+    "Accel": 3000,
+    "SafeZ": 10,
+    "Tool": "vacuum1",
+    "Enabled": true
+  }
+]

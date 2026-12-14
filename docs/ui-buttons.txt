@@ -1,0 +1,19 @@
+﻿连接并回零 | False
+安全断开 | True
+向上键 | False
+向下键 | False
+X- | True
+X+ | True
+Y- | True
+Y+ | True
+Z- | True
+Z+ | True
+R- | True
+R+ | True
+保存当前点位 | True
+刷新列表 | True
+移动到选中点 | True
+运行托盘 3×4（12 件） | True
+视觉示教 / 训练… | True
+视觉检测（Mock，快速） | True
+清空日志 | True

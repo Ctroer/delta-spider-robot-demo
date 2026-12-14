@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SpiderRobot.Vision.Mvs</RootNamespace>
+    <AssemblyName>SpiderRobot.Vision.Mvs</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpiderRobot.Core/SpiderRobot.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 来自用户旧工程 热转印\Zmc_laser 的海康 MVS .NET 封装（.NET Framework 2.0，可在 .NET 8 加载）。
+         运行时还需要安装 MVS SDK 的原生 MvCameraControl.dll（Win64_x64）。 -->
+    <Reference Include="MvCameraControl.Net">
+      <HintPath>../../libs/MvCameraControl.Net.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SpiderRobot.Ui</RootNamespace>
+    <AssemblyName>SpiderRobot.Ui</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpiderRobot.Core/SpiderRobot.Core.csproj" />
+    <ProjectReference Include="../SpiderRobot.Communication/SpiderRobot.Communication.csproj" />
+    <ProjectReference Include="../SpiderRobot.Motion/SpiderRobot.Motion.csproj" />
+    <ProjectReference Include="../SpiderRobot.Safety/SpiderRobot.Safety.csproj" />
+    <ProjectReference Include="../SpiderRobot.Vision.Mvs/SpiderRobot.Vision.Mvs.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- UI 里的图片载入/虚拟旋转需要 OpenCV；版本与闭源视觉模块保持一致。 -->
+    <PackageReference Include="OpenCvSharp4" Version="4.13.0.20260627" />
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.13.0.20260627" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 闭源模块：只提供混淆后的二进制，源码不在此仓库。 -->
+    <Reference Include="SpiderRobot.Application">
+      <HintPath>../../libs/proprietary/SpiderRobot.Application.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="SpiderRobot.Calibration">
+      <HintPath>../../libs/proprietary/SpiderRobot.Calibration.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="SpiderRobot.Vision">
+      <HintPath>../../libs/proprietary/SpiderRobot.Vision.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

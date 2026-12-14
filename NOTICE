@@ -1,0 +1,36 @@
+SpiderRobot Delta 蜘蛛手上位机演示版
+Copyright (c) 2026 Ctroer (lq)
+
+本仓库公开部分基于 Apache License 2.0 发布，详见 LICENSE。
+libs/proprietary/ 下的闭源模块使用单独的二进制许可，详见 LICENSE-PROPRIETARY.txt。
+
+第三方组件与参考
+----------------
+
+1. .NET 8 / Windows Forms
+   MIT License, Copyright (c) .NET Foundation and Contributors
+   https://github.com/dotnet/runtime
+
+2. OpenCvSharp4 / OpenCvSharp4.runtime.win 4.13.0.20260627
+   Apache License 2.0
+   https://github.com/shimat/opencvsharp
+
+3. OpenCV
+   Apache License 2.0 (OpenCV 4.5.0 起)
+   https://opencv.org
+
+4. 海康机器人 MVS SDK
+   不随本仓库或 Release 分发。使用者需自行安装 MVS SDK 并遵守海康的许可条款。
+   https://www.hikrobotics.com
+
+5. Delta-X-Software
+   原项目为 Apache License 2.0。本工程是独立实现的 C# 上位机骨架，
+   未复制其 Qt 代码，仅参考公开的 Delta 机器人运动学与工艺概念。
+
+6. 正运动 ZAux / ZMC4 控制器
+   适配器仅通过公开的 ZAux DLL 接口调用；DLL 与控制器固件不随本仓库分发，
+   需自行安装正运动驱动并遵守其许可条款。
+   https://www.zmotion.com.cn
+
+本工程不是安全认证产品。急停、安全门、STO、限位等安全功能必须在
+控制器/PLC/安全回路中硬线实现，软件联锁仅作为辅助。

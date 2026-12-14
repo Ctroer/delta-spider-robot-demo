@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SpiderRobot.Ui/SpiderRobot.Ui.csproj" />
+    <Project Path="src/SpiderRobot.Core/SpiderRobot.Core.csproj" />
+    <Project Path="src/SpiderRobot.Communication/SpiderRobot.Communication.csproj" />
+    <Project Path="src/SpiderRobot.Motion/SpiderRobot.Motion.csproj" />
+    <Project Path="src/SpiderRobot.Vision.Mvs/SpiderRobot.Vision.Mvs.csproj" />
+    <Project Path="src/SpiderRobot.MvsProbe/SpiderRobot.MvsProbe.csproj" />
+    <Project Path="src/SpiderRobot.Safety/SpiderRobot.Safety.csproj" />
+    <Project Path="src/SpiderRobot.Host/SpiderRobot.Host.csproj" />
+  </Folder>
+</Solution>

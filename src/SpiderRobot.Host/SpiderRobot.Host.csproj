@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SpiderRobot.Host</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpiderRobot.Core/SpiderRobot.Core.csproj" />
+    <ProjectReference Include="../SpiderRobot.Communication/SpiderRobot.Communication.csproj" />
+    <ProjectReference Include="../SpiderRobot.Motion/SpiderRobot.Motion.csproj" />
+    <ProjectReference Include="../SpiderRobot.Safety/SpiderRobot.Safety.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="SpiderRobot.Application">
+      <HintPath>../../libs/proprietary/SpiderRobot.Application.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
